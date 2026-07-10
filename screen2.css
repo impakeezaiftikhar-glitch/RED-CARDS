@@ -1,38 +1,190 @@
-*{
-    margin:0;
-    padding:0;
-    box-sizing:border-box;
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
 }
 
-body{
+body {
     font-family: Arial, sans-serif;
+    background-color: #f7f7f7; 
 }
 
-.hero{
-    background:#9f2329;
-    color:white;
-    min-height:700px;
-    padding:50px;
+/* MAROON BANNER STYLING */
+.header-banner {
+    width: 100%;                
+    margin: 0 auto;           
+    background: #923535;      
+    padding-top: 60px;
+    padding-bottom: 120px;    
+    color: white;
+    position: relative;
+    clip-path: polygon(0 0, 100% 0, 100% 85%, 85% 100%, 0 100%);
 }
 
-.logo{
-    width:90px;
-    margin-bottom:20px;
+.header-content {
+    width: 85%;
+    margin: 0 auto;
 }
 
-h1{
-    font-size:55px;
-    font-weight:bold;
+.banner-logo {
+    width: 150px;
+    height: auto;
+    margin-bottom: 25px;
+    margin-left: 10px;
+    margin-top: -20px;
 }
 
-h2{
-    color:black;
-    font-size:28px;
-    margin-bottom:30px;
+.header-content h1 {
+    font-size: 100px;
+    font-weight: 900;
+    letter-spacing: -1.5px;   
+    margin-bottom: -25px;
+     margin-left: 10px;
 }
 
-p{
-    width:70%;
-    line-height:1.8;
-    margin-bottom:25px;
+.header-content h2 {
+    font-size: 49px;
+    font-weight: 900;
+    font-family: 'Arial Black', Impact, sans-serif;
+    color: #000000;      
+    letter-spacing: -0.5px;      
+    margin-bottom: 35px;
+     margin-left: 10px;
+}
+
+.desc-text {
+    font-size: 28px;          
+    line-height: 1.6;        
+    color: #ffffff;
+    margin-bottom: 20px;
+    max-width: 94%;    
+    margin-left: 10px;      
+}
+
+/* MIDDLE LOGOS CONTAINER */
+.awards-container {
+    width: 100%;               
+    margin: 40px auto;  
+    margin-top: 2px;      
+    padding: 30px 40px;          
+    background: white;
+}
+
+.award-category {
+    margin-bottom: 40px;  
+    margin-top: 40px;    
+}
+
+.category-title {
+    font-size:75px;
+    font-weight: 900;
+    font-family: 'Arial Black', Impact, sans-serif; 
+    color: #000000;
+    position: relative;
+    padding-left: 150px;       
+    display: flex;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+/* Left side ka maroon arrow cut icon */
+.category-title::before {
+    content: "";
+    position: absolute;
+    left: 80px;
+    width: 50px;
+    height: 50px;
+    background-color: #923535; 
+    margin-bottom: -10px;
+    clip-path: polygon(100% 0, 0% 100%, 100% 100%);
+}
+.logos-row {
+    display: flex;
+    justify-content: space-between; 
+    align-items: center;
+    
+    
+    width: 100%;
+    max-width: 1100px; 
+    
+ 
+   margin-left: 50px;
+    padding: 25px 0;
+    margin-bottom: 80px;
+}
+
+.logo-item {
+    display: flex;
+    flex-direction: column;         
+    align-items: center;            
+    text-align: center;
+    flex: 1;                        
+}
+
+.logo-item img {
+    width: 110px;                    
+    height: auto;
+    margin-bottom: 12px;
+}
+
+.logo-title {
+    font-size: 18px; 
+    font-weight: bold;
+    color: #923535;                
+    text-transform: capitalize;
+    line-height: 1.2;
+}
+
+.logo-subtitle {
+    font-size: 15px;
+    font-weight: 900;              
+    color: #000000;                
+    text-transform: capitalize;
+}
+/* MAIN RED BLOCK CONTAINER */
+.red-card-section {
+    width: 100%;
+    background-color: #923535; 
+    position: relative;        
+    padding: 60px 0;           
+    overflow: hidden;          
+    margin-top: -40px;
+}
+
+/* TEXT BOX STYLING */
+.red-card-content {
+    max-width: 1100px;         
+    width: 100%;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+.red-card-content h1 {
+    color: #ffffff;
+    font-family: 'Arial Black', Gadget, sans-serif; 
+    font-size: 52px;          
+    font-weight: 900;
+    line-height: 1.2;
+    margin: 0;
+    margin-top: 30px;
+    margin-left: 1px;
+    
+}
+
+/* RIGHT CORNER WHITE TRIANGLE CUT EFFECT */
+.corner-cut {
+    position: absolute;
+    bottom: 0;
+    right: 0;
+    width: 0;
+    height: 0;
+   
+    border-bottom: 110px solid #ffffff; 
+    border-left: 110px solid transparent;
+}
+.footer-black-line {
+    width: 100%;
+    max-width: 100%;
+    height: 12px;
+    background-color: #141615;
 }
